@@ -1,0 +1,33 @@
+install postgreSQL and set up 
+open psql shell in your laptop
+   CREATE DATABASE lockbox_db;       # Create the database
+   CREATE USER myrock WITH PASSWORD 'susant@5656';          #Create a user
+   GRANT ALL PRIVILEGES ON DATABASE lockbox_db TO myrock;      # Grant privileges
+
+open lockbox file with vscode install all packeges by
+
+# Install dependencies from requirements.txt
+pip install --upgrade pip
+pip install -r requirements.txt
+
+#create superuser
+python manage.py createsuperuser
+
+# Collect static files (for deployment)
+python manage.py collectstatic --no-input
+
+# Apply database migrations
+python manage.py migrate
+
+#runserver 
+python manage.py runserver
+
+
+
+install postgreSQL and set up 
+open psql shell in your laptop
+   CREATE DATABASE lockbox_db;       # Create the database
+   CREATE USER myrock WITH PASSWORD 'susant@5656';          #Create a user
+   GRANT ALL PRIVILEGES ON DATABASE lockbox_db TO myrock;      # Grant privileges
+
+open file with vscode install all packeges by
